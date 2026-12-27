@@ -223,7 +223,7 @@ def shell(page: dict, body: str, entries: "list[tuple[str, str]]") -> str:
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="guide.html">User guide</a>
-        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="privacy-policy.html">Privacy policy</a> <a href="terms.html">Terms of use</a>
         <a href="https://github.com/jayvirbhaii/Pocode">Source{STARS}</a>
         <a href="changelog.html">Release notes</a>
         <a href="https://github.com/jayvirbhaii/Pocode/releases">Releases</a>
