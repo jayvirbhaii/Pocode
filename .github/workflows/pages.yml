@@ -23,6 +23,7 @@ on:
       - "docs/site/**"
       - "docs/USER_GUIDE.md"
       - "docs/PRIVACY_POLICY.md"
+      - "docs/TERMS_OF_USE.md"
       - "CHANGELOG.md"
       - "scripts/build-docs-site.py"
       - "scripts/fetch-site-live.py"

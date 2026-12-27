@@ -182,9 +182,9 @@ flowchart TD
 
 ## 🚀 Getting Started
 
-### Install from Google Play
+### Install the APK
 
-1. **Install** from [Google Play](https://play.google.com/store/apps/details?id=com.pocode) (official package ID: `com.pocode`).
+1. **Download** `app-release.apk` from [GitHub Releases](https://github.com/jayvirbhaii/Pocode/releases/latest) and install it.
 2. Open the app. Core binaries extract automatically the first time, behind a progress bar.
 3. Pick your languages (Ruby, Java 25, C/C++). They install automatically.
 4. Start coding. Editor, terminal, and tools are ready.

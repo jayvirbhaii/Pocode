@@ -57,6 +57,13 @@ PAGES = [
         "nav": "privacy",
     },
     {
+        "source": ROOT / "docs/TERMS_OF_USE.md",
+        "output": SITE / "terms.html",
+        "title": "Terms of use",
+        "description": "The terms for using Pocode.",
+        "nav": "terms",
+    },
+    {
         "source": ROOT / "CHANGELOG.md",
         "output": SITE / "changelog.html",
         "title": "Release notes",
