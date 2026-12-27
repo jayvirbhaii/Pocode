@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jayvirbhaii/Pocode/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/jayvirbhai/Pocode/build.yml?style=flat-square&logo=github&label=CI" alt="CI"></a>
-  <a href="https://github.com/jayvirbhaii/Pocode/releases"><img src="https://img.shields.io/github/v/release/jayvirbhai/Pocode?style=flat-square&logo=github" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/jayvirbhai/Pocode?style=flat-square" alt="License"></a>
-  <a href="https://github.com/jayvirbhaii/Pocode/stargazers"><img src="https://img.shields.io/github/stars/jayvirbhai/Pocode?style=flat-square&logo=github" alt="Stars"></a>
-  <a href="https://github.com/jayvirbhaii/Pocode/issues"><img src="https://img.shields.io/github/issues/jayvirbhai/Pocode?style=flat-square" alt="Issues"></a>
+  <a href="https://github.com/jayvirbhaii/Pocode/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/jayvirbhaii/Pocode/build.yml?style=flat-square&logo=github&label=CI" alt="CI"></a>
+  <a href="https://github.com/jayvirbhaii/Pocode/releases"><img src="https://img.shields.io/github/v/release/jayvirbhaii/Pocode?style=flat-square&logo=github" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/jayvirbhaii/Pocode?style=flat-square" alt="License"></a>
+  <a href="https://github.com/jayvirbhaii/Pocode/stargazers"><img src="https://img.shields.io/github/stars/jayvirbhaii/Pocode?style=flat-square&logo=github" alt="Stars"></a>
+  <a href="https://github.com/jayvirbhaii/Pocode/issues"><img src="https://img.shields.io/github/issues/jayvirbhaii/Pocode?style=flat-square" alt="Issues"></a>
 </p>
 
 <p align="center">
@@ -34,20 +34,15 @@
 
 ---
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.pocode">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="250">
-  </a>
+  <a href="https://github.com/jayvirbhaii/Pocode/releases/latest"><strong>Download the APK</strong></a>
 </p>
 
-> [!TIP]
->
-> ### 🚀 Now Available on Google Play!
->
-> Pocode is publicly available on Google Play. Download it now and start coding on your Android device.
->
-> 🔗 **[Get Pocode on Google Play](https://play.google.com/store/apps/details?id=com.pocode)**
->
-> The official Google Play package ID is `com.pocode`. Verify this package ID to make sure you are installing the official app.
+<p align="center">
+  <img src="docs/screenshots/01_editor.png" width="200" alt="Editor and terminal">
+  <img src="docs/screenshots/08_terminal.png" width="200" alt="Terminal">
+  <img src="docs/screenshots/02_get_started.png" width="200" alt="Get started">
+  <img src="docs/screenshots/04_extensions.png" width="200" alt="Extensions">
+</p>
 
 
 
